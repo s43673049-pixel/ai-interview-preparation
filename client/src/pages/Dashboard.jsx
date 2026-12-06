@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { Target, FileText, Award } from "lucide-react";
 import { LineChart, Line, ResponsiveContainer, Tooltip, XAxis } from "recharts";
 import api from "../api/client";
-import { useAuth } from "../context/AuthContext";
+import { useAuth } from "../hooks/useAuth";
 import Layout from "../components/Layout";
 import StatCard from "../components/StatCard";
 import ScoreBadge from "../components/ScoreBadge";
